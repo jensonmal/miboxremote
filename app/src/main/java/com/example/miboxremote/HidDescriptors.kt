@@ -98,7 +98,7 @@ object HidDescriptors {
         ';'  -> 0x00.toByte() to 0x33.toByte()
         ':'  -> MOD_SHIFT     to 0x33.toByte()
         '\'' -> 0x00.toByte() to 0x34.toByte()
-        '"' -> MOD_SHIFT     to 0x34.toByte()
+        '"'  -> MOD_SHIFT     to 0x34.toByte()
         '`'  -> 0x00.toByte() to 0x35.toByte()
         '~'  -> MOD_SHIFT     to 0x35.toByte()
         ','  -> 0x00.toByte() to 0x36.toByte()
